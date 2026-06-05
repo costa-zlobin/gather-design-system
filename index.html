@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gather — Design System</title>
+  <link rel="stylesheet" href="colors_and_type.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-ui);
+      background: #E9EDF5;
+      color: var(--ink-900);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .wrap { max-width: 520px; width: 100%; }
+    .brand {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin: 0 0 8px;
+    }
+    .sub {
+      margin: 0 0 32px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: rgba(9, 23, 50, 0.6);
+    }
+    .cards { display: flex; flex-direction: column; gap: 12px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #F8FAFF;
+      border-radius: 20px;
+      padding: 20px 22px;
+      transition: transform .12s ease, opacity .12s ease;
+    }
+    a.card:active { transform: scale(.98); opacity: .92; }
+    a.card:hover { background: #f0f4ff; }
+    .card-title {
+      font-weight: 500;
+      font-size: 16px;
+      margin: 0 0 4px;
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.45;
+      color: rgba(9, 23, 50, 0.55);
+    }
+    .card-primary {
+      background: var(--blue-500);
+      color: #fff;
+    }
+    .card-primary .card-desc { color: rgba(255, 255, 255, 0.8); }
+    .card-primary:hover { background: #2f6fe8; }
+    .section {
+      margin: 28px 0 10px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: rgba(9, 23, 50, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="brand">Gather</h1>
+    <p class="sub">Design system &amp; interactive prototypes for the Gather mobile app.</p>
+
+    <div class="cards">
+      <a class="card card-primary" href="ui_kits/app/index.html">
+        <p class="card-title">App UI Kit</p>
+        <p class="card-desc">Interactive home screen — swipe invitations, tap “I'm in”, open chat.</p>
+      </a>
+      <a class="card" href="app_flows/index.html">
+        <p class="card-title">App Flows</p>
+        <p class="card-desc">38 screens across 7 flows — onboarding, tabs, circles, empty states.</p>
+      </a>
+    </div>
+
+    <p class="section">Design spec</p>
+    <div class="cards">
+      <a class="card" href="preview/colors-primary.html">
+        <p class="card-title">Preview cards</p>
+        <p class="card-desc">Colors, type, buttons, badges, spacing, components.</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

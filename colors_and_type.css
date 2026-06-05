@@ -1,0 +1,202 @@
+/* ============================================================
+   GATHER — Color & Type foundations
+   Single source of truth for the design system.
+   Fonts:
+     Host Grotesk  (UI)            — SELF-HOSTED, fonts/HostGrotesk-*.ttf
+     Space Grotesk (numeric/accent)— SELF-HOSTED, fonts/SpaceGrotesk-*.ttf
+     Archivo       (display)       — SELF-HOSTED, fonts/Archivo-*.ttf (SUBSTITUTE for Druk Wide Cy TT)
+   All families self-hosted — no external font CDN required.
+   ============================================================ */
+
+/* ---------- Self-hosted brand fonts ---------- */
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 300;
+  font-display: swap; src: url("fonts/HostGrotesk-Light.ttf") format("truetype"); }
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("fonts/HostGrotesk-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 500;
+  font-display: swap; src: url("fonts/HostGrotesk-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 600;
+  font-display: swap; src: url("fonts/HostGrotesk-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Host Grotesk"; font-style: normal; font-weight: 700;
+  font-display: swap; src: url("fonts/HostGrotesk-Bold.ttf") format("truetype"); }
+
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 300;
+  font-display: swap; src: url("fonts/SpaceGrotesk-Light.ttf") format("truetype"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("fonts/SpaceGrotesk-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500;
+  font-display: swap; src: url("fonts/SpaceGrotesk-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 600;
+  font-display: swap; src: url("fonts/SpaceGrotesk-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 700;
+  font-display: swap; src: url("fonts/SpaceGrotesk-Bold.ttf") format("truetype"); }
+
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("fonts/Archivo-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 500;
+  font-display: swap; src: url("fonts/Archivo-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 600;
+  font-display: swap; src: url("fonts/Archivo-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 700;
+  font-display: swap; src: url("fonts/Archivo-Bold.ttf") format("truetype"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 800;
+  font-display: swap; src: url("fonts/Archivo-ExtraBold.ttf") format("truetype"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 900;
+  font-display: swap; src: url("fonts/Archivo-Black.ttf") format("truetype"); }
+
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 100;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Thin.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 200;
+  font-display: swap; src: url("fonts/CabinetGrotesk-ExtraLight.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 300;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Light.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 500;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 700;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Bold.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 800;
+  font-display: swap; src: url("fonts/CabinetGrotesk-ExtraBold.ttf") format("truetype"); }
+@font-face { font-family: "Cabinet Grotesk"; font-style: normal; font-weight: 900;
+  font-display: swap; src: url("fonts/CabinetGrotesk-Black.ttf") format("truetype"); }
+
+:root {
+  /* ---------- Base palette (raw values) ---------- */
+  --blue-500:      #377BF6;            /* primary action / brand accent     */
+  --blue-600:      #2E6AE0;            /* primary pressed                    */
+  --blue-tint:     rgba(55,123,246,.08);/* info badge / nav bar / soft fill */
+  --ink-900:       #091732;            /* primary text — deep navy           */
+  --ink-60:        rgba(9,23,50,.60);  /* secondary text / meta              */
+  --ink-40:        rgba(9,23,50,.40);  /* tertiary / inactive nav            */
+  --ink-08:        rgba(9,23,50,.08);  /* hairlines / dividers               */
+  --green-500:     #03C977;            /* success / confirmed                */
+  --green-tint:    rgba(3,201,119,.08);/* success badge fill                 */
+  --mint-200:      #D2FFBC;            /* fallback initials-avatar fill      */
+  --white:         #FFFFFF;
+  --surface:       #F8FAFF;            /* card & panel surface (blue-white)  */
+  --display-ink:   #100F0F;            /* near-black for display numerals    */
+
+  /* white-on-image overlay inks (used on hero photo cards) */
+  --on-image:      #FFFFFF;
+  --on-image-60:   rgba(255,255,255,.60);
+
+  /* ---------- Semantic color roles ---------- */
+  --color-bg:            var(--white);
+  --color-surface:       var(--surface);
+  --color-text:          var(--ink-900);
+  --color-text-muted:    var(--ink-60);
+  --color-text-subtle:   var(--ink-40);
+  --color-border:        var(--ink-08);
+  --color-primary:       var(--blue-500);
+  --color-primary-press: var(--blue-600);
+  --color-on-primary:    var(--white);
+  --color-success:       var(--green-500);
+
+  /* ---------- Typography families ---------- */
+  --font-ui:      "Host Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-numeric: "Space Grotesk", "Host Grotesk", system-ui, sans-serif;
+  --font-title:   "Cabinet Grotesk", "Host Grotesk", system-ui, sans-serif; /* screen titles */
+  --font-display: "Druk Wide Cy TT", "Archivo", "Host Grotesk", system-ui, sans-serif; /* wordmark; Druk pending → Archivo */
+
+  /* Default tracking — Gather sets nearly everything to -0.5px */
+  --tracking-tight: -0.5px;
+
+  /* ---------- Type scale (size / line-height) ---------- */
+  --t-display:   32px;  --lh-display:  36px;   /* hero plan title (Medium)   */
+  --t-title:     16px;  --lh-title:    20px;   /* section header / greeting  */
+  --t-body:      14px;  --lh-body:     20px;   /* card title / button label  */
+  --t-meta:      12px;  --lh-meta:     16px;   /* time, location, captions   */
+  --t-micro:     10px;  --lh-micro:    12px;   /* badges, nav labels         */
+
+  /* ---------- Radii ---------- */
+  --r-pill:    800px;   /* status badges, soft chips      */
+  --r-hero:    28px;    /* full-bleed image hero card     */
+  --r-card:    24px;    /* plan / circle cards            */
+  --r-inner:   20px;    /* nested blocks inside a card    */
+  --r-button:  16px;    /* primary & outline buttons      */
+  --r-fab:     12px;    /* center "+" action / nav active */
+  --r-icon:    8px;     /* round icon buttons in header   */
+
+  /* ---------- Spacing (4px base) ---------- */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px;
+
+  /* ---------- Elevation ---------- *
+   * Gather is a near-flat system: depth comes from the --surface
+   * blue-white fill, not drop shadows. Two soft shadows only:    */
+  --shadow-card:  0 1px 2px rgba(9,23,50,.04);
+  --shadow-float: 0 8px 24px rgba(9,23,50,.10);  /* sheets / floating nav */
+
+  /* gradient that protects white text over photography (bottom-up) */
+  --scrim: linear-gradient(0deg,
+              rgba(0,0,0,.81) 0%, rgba(0,0,0,.58) 42%,
+              rgba(0,0,0,.35) 72%, rgba(0,0,0,0) 100%);
+}
+
+/* ============================================================
+   Semantic element defaults — apply with class names so the
+   system is portable into any HTML/JSX surface.
+   ============================================================ */
+
+.gx-display {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--t-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-screen-title {  /* large screen / onboarding headline — Cabinet Grotesk */
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.6px;
+}
+.gx-title {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--t-title);
+  line-height: var(--lh-title);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-body {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-label {  /* button / emphasised body */
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-meta {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: var(--t-meta);
+  line-height: var(--lh-meta);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-badge {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: var(--t-micro);
+  line-height: var(--lh-micro);
+  letter-spacing: var(--tracking-tight);
+}
+.gx-numeric {  /* counts: "3/4 interested", brand numerals */
+  font-family: var(--font-numeric);
+  font-weight: 400;
+  letter-spacing: var(--tracking-tight);
+}
+.gx-brandmark {  /* DISPLAY / wordmark — Druk-style */
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-stretch: 125%;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
